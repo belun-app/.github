@@ -1,7 +1,5 @@
 <p align="center"><img src="banner.svg" alt="Belun, the kind old man of Belarusian folk tales, with his staff and sack, next to the words belun.app: free online tools that run in your browser" width="100%"></p>
 
-# belun.app
-
 Free online tools that run in your browser: PDF, images, text, developer tools and calculators
 in English and Russian. No account is needed and the files you open stay on your device.
 Site: [belun.app](https://belun.app/)
